@@ -1,0 +1,29 @@
+{
+  "slug": "tiktok-shop-creator-affiliate-clawback-shiel",
+  "name": "TikTok Shop Creator-Affiliate Clawback Shield",
+  "platform": "tiktok",
+  "niche": "TikTok Shop & TikTok for Business • FinOps & Margin Protection",
+  "pitch_summary": "Automates the reconciliation of affiliate commission clawbacks against returned inventory and shipping subsidy reversals, preventing 15-20% margin erosion in live-commerce cycles. The platform syncs via Webhooks to trigger instant credit adjustments for creators based on real-time order status updates.",
+  "price_display": "R$ 249,90/mês",
+  "actions": [
+    "reconcile_clawback_eligibility",
+    "calculate_net_margin_post_return",
+    "trigger_affiliate_payout_adjustment"
+  ],
+  "sample_payload": {
+    "order_id": "TT-9982347102934",
+    "affiliate_id": "creator_8829",
+    "gross_commission": 45.5,
+    "shipping_subsidy_reversal": 12.2,
+    "return_status": "fully_refunded",
+    "is_eligible_for_clawback": true,
+    "currency": "BRL"
+  },
+  "scopes": [
+    "shop.order.read",
+    "shop.affiliate.read",
+    "shop.finance.read",
+    "shop.finance.write"
+  ],
+  "payment_url": "https://buy.stripe.com/bJe9AV6817Cae8AeMz9N13E"
+}
